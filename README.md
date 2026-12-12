@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36264257/README.md)[Uploading README.# Classical, Semiclassical and Quantum Cellular Automata
+# Classical, Semiclassical and Quantum Cellular Automata
 
 CellDy is a Python library and notebook series that builds up from elementary cellular automata (ECA) to quantum cellular automata (QCA), with the aim of studying chaotic behaviour in the quantum regime. Each step is derived from close to first principles: deterministic ECA → information-theoretic and dynamical classification → Markov transition matrices → probabilistic / semiclassical CA → spectral analysis → block CA → QCA.
 
